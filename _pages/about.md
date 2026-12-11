@@ -19,13 +19,21 @@ redirect_from:
 
 I am a first-year CS PhD student at the <a href='https://www.umass.edu/'>University of Massachusetts Amherst</a>, advised by Prof. <a href='https://people.cs.umass.edu/~juanzhai/'>Juan Zhai</a>. I received my B.Eng in Network Engineering from <a href='https://www.scut.edu.cn/'>South China University of Technology</a> in 2022. 
 
-My research interest includes Trustworthy AI and AI Safety.
+My research interest includes Trustworthy AI, AI Safety, and AI for Software Engineering (e.g., LLM-based automated program repair).
 
 
 # 🔥 News
+- *2026.11*: &nbsp;📄 Our paper BRIEF on LLM-based program repair is now on <a href='https://arxiv.org/abs/2611.38455'>arXiv</a>. 
+- *2026.09*: &nbsp;🎓 I joined <a href='https://www.umass.edu/'>UMass Amherst</a> as a CS PhD student. 
 - *2025.08*: &nbsp;🎉🎉 1 paper is accepted to EMNLP 2025. 
 
 # 📝 Publications 
+
+[BRIEF: An Evidence-Assessed Repair-Intent Interface for LLM-Based Program Repair](https://arxiv.org/abs/2611.38455)
+
+**Yi Su**, Zhenghang Zhao, Wei Cheng, Haifeng Chen, Juan Zhai
+
+**Under review** (arXiv:2611.38455)
 
 [Understanding how value neurons shape the generation of specified values in llms](https://aclanthology.org/2025.findings-emnlp.501.pdf)
 
