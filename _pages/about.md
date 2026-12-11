@@ -19,7 +19,7 @@ redirect_from:
 
 I am a first-year CS PhD student at the <a href='https://www.umass.edu/'>University of Massachusetts Amherst</a>, advised by Prof. <a href='https://people.cs.umass.edu/~juanzhai/'>Juan Zhai</a>. I received my B.Eng in Network Engineering from <a href='https://www.scut.edu.cn/'>South China University of Technology</a> in 2022. 
 
-My research interest includes Trustworthy AI, AI Safety, and AI for Software Engineering (e.g., LLM-based automated program repair).
+My research interest includes Trustworthy AI, AI Safety, and LLM Agents for Code.
 
 
 # 🔥 News
