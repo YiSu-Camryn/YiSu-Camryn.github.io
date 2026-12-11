@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am an incoming CS PhD student at the <a href='https://www.umass.edu/'>University of Massachusetts Amherst</a>, advised by Prof. <a href='https://people.cs.umass.edu/~juanzhai/'>Juan Zhai</a>. I received my B.Eng in Network Engineering from <a href='https://www.scut.edu.cn/'>South China University of Technology</a> in 2022. 
+I am a first-year CS PhD student at the <a href='https://www.umass.edu/'>University of Massachusetts Amherst</a>, advised by Prof. <a href='https://people.cs.umass.edu/~juanzhai/'>Juan Zhai</a>. I received my B.Eng in Network Engineering from <a href='https://www.scut.edu.cn/'>South China University of Technology</a> in 2022. 
 
 My research interest includes Trustworthy AI and AI Safety.
 
@@ -34,7 +34,7 @@ My research interest includes Trustworthy AI and AI Safety.
 **Conference on Empirical Methods in Natural Language Processing(EMNLP2025, Findings)**
 
 # 📖 Educations
-- *2026.09 - (expected 2031)*, Ph.D. (starting Fall 2026), <a href='https://www.umass.edu/'>University of Massachusetts Amherst</a>. 
+- *2026.09 - (expected 2031)*, Ph.D. student in Computer Science, <a href='https://www.umass.edu/'>University of Massachusetts Amherst</a>. 
 - *2018.09 - 2022.06*, Undergraduate, <a href='https://www.scut.edu.cn/'>South China University of Technology</a>. 
 
 # 💼 Work Experience
